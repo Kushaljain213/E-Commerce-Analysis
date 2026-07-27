@@ -122,7 +122,3 @@ For a v2 schema, add: `sessions`, `returns`, `promotions`, `order_promotions`
 (junction table), and `payment_transactions`. These six tables unlock the analyses
 that actually drive business decisions.
 
----
-
-*Prepared as part of the [E-Commerce SQL Analytics](https://github.com/tarang-tj/ecommerce-sql) project.*
-*All figures reference the included seed dataset (`data/seed.sql`).*
